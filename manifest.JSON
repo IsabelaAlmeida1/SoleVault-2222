@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "SoleVault - Streetwear",
+  "short_name": "SoleVault",
+  "description": "Streetwear, sneakers e estilo.",
+  "lang": "pt-BR",
+  "start_url": "./login.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
